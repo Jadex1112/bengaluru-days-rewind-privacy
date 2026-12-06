@@ -23,4 +23,4 @@ The game is rated 16+ (fights, drinking scenes and strong language) and is not d
 The game's map is based on OpenStreetMap data, (c) OpenStreetMap contributors, available under the Open Database Licence (https://www.openstreetmap.org/copyright).
 
 ## Your choices and contact
-For questions or requests about this policy, open an issue on this page's GitHub repository or contact JD Games through the game's store listing. We may update this policy; the date above shows the latest version.
+For questions or requests about this policy, email JD Games at mailtojdgames@gmail.com (or open an issue on this page's GitHub repository). We may update this policy; the date above shows the latest version.
